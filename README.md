@@ -380,3 +380,9 @@ carries the same licence. Third-party file licensing is detailed in [COPYING](./
 ## Vault category search update
 
 The vault category search implementation adds a local tag filter, metadata-only entry matching, clear controls, and query resets. Build and native acceptance are pending. See [the feature article](docs/features/search/vault-category-search.md).
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `COPYING`.
